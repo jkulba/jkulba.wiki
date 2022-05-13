@@ -1,3 +1,3 @@
 ## Table of Contents
 
-####[Manjaro Setup](manjaro/#manjaro-image-installation)
+#### [Manjaro Setup](manjaro/#manjaro-image-installation)
