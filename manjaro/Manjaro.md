@@ -1,7 +1,5 @@
 # Manjaro Development Environment Setup, 2022
 
-## James Kulba, May 12, 2022
-
 ## Manjaro Image Installation
 
 My preference is the Gnome window toolkit. Use the following URL to download the latest ISO image.
