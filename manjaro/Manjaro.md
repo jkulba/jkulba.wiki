@@ -53,7 +53,7 @@ _Install from AUR - ‘github-cli’_
 
 _Install from AUR - ‘docker”, “docker-compose’_
 
-## Atom editor
+## Atom Editor
 
 _Install from AUR - ‘atom’_
 
